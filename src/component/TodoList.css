@@ -1,0 +1,13 @@
+.TodoList.searchbar{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid rebeccapurple;
+    padding-top: 15px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.TodoList.searchbar:focus {
+    outline: none;
+    border-bottom: 1px solid rosybrown;
+}
