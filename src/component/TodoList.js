@@ -1,13 +1,21 @@
 import './TodoList.css'
 import TodoItem from "./TodoItem";
-import { useState } from 'react';
+import { useContext, useState } from 'react';
+import { TodoContext } from '../App';
 
 
 
 
-function TodoList({todo,onUpdate,onDelete}) {
+function TodoList() {
 
     const[search,setSearch] =useState("");
+
+  
+       const {todo,onUpdate,onDelete} = useContext(TodoContext);
+      
+        
+    
+    
 
     function onChangeSearch(e){
         setSearch(e.target.value);
@@ -19,7 +27,7 @@ function TodoList({todo,onUpdate,onDelete}) {
             return todo;
         }else {  //filtering된 todo를 반환해야 하다
 
-       return todo.filter((item) => item.content.toLowerCase().includes(search).toLowerCase());
+       return todo.filter((item) => item.content.toLowerCase().includes(search.toLowerCase()));
              
 
         }

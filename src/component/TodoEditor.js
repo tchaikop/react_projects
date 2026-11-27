@@ -1,7 +1,11 @@
-import { useRef, useState } from 'react';
+import { useContext, useRef, useState } from 'react';
 import './TodoEditor.css';
+import { TodoContext } from '../App';
 
-function TodoEditor({onCreate}) {
+
+function TodoEditor() {
+
+  const {onCreate} = useContext(TodoContext);
 
     const[content,setcontent] =useState("");
     const inputRef = useRef();
