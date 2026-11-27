@@ -48,12 +48,41 @@ function App() {
     idRef.current += 1;  //리스트에 넣은 후 id값 1증가 시킴
   }
 
+  
+
+// isDone => false->true
+  function onUpdate(targetId) {
+    setTodo(todo.map((item)=>{
+
+      if(item.id === targetId) {
+        return {...item, isDone : !item.isDone};
+      }else {
+        return item;
+      }
+      
+    }
+  
+  )
+);
+  }
+
+  //할일 객체 삭제 함수 -> 삭제해야 할 할일 객체를 제외하는 필터링 함수
+
+  function onDelete(targetId){
+
+    setTodo(
+    todo.filter((item) =>
+      item.id !== targetId  //삭제 해야 할 아이디 할일 객체를 제외한 할일 객체만 배열로 생성
+    )
+  );
+  }
+
   return (
     <div className="App">
       
     <Header />
     <TodoEditor onCreate={onCreate}/>
-    <TodoList />
+    <TodoList todo={todo} onUpdate={onUpdate} onDelete={onDelete}/>
 
     </div>
   );
