@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tchaikop/react_projects.git/static/css/main.c8607ba4.css",
+    "main.js": "/tchaikop/react_projects.git/static/js/main.ad112619.js",
+    "index.html": "/tchaikop/react_projects.git/index.html",
+    "main.c8607ba4.css.map": "/tchaikop/react_projects.git/static/css/main.c8607ba4.css.map",
+    "main.ad112619.js.map": "/tchaikop/react_projects.git/static/js/main.ad112619.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8607ba4.css",
+    "static/js/main.ad112619.js"
+  ]
+}
