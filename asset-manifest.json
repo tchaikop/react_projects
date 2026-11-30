@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/tchaikop/react_projects.git/static/css/main.c8607ba4.css",
-    "main.js": "/tchaikop/react_projects.git/static/js/main.ad112619.js",
-    "index.html": "/tchaikop/react_projects.git/index.html",
-    "main.c8607ba4.css.map": "/tchaikop/react_projects.git/static/css/main.c8607ba4.css.map",
-    "main.ad112619.js.map": "/tchaikop/react_projects.git/static/js/main.ad112619.js.map"
+    "main.css": "/react_projects/static/css/main.c8607ba4.css",
+    "main.js": "/react_projects/static/js/main.ad112619.js",
+    "index.html": "/react_projects/index.html",
+    "main.c8607ba4.css.map": "/react_projects/static/css/main.c8607ba4.css.map",
+    "main.ad112619.js.map": "/react_projects/static/js/main.ad112619.js.map"
   },
   "entrypoints": [
     "static/css/main.c8607ba4.css",
